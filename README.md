@@ -1,6 +1,6 @@
 # Projeto Integrador — Banco de Dados da Biblioteca Comunitária Ler Mais
 
-Projeto da disciplina Fundamentos de Banco de Dados — Cenário 1: Sistema de biblioteca.
+Projeto da disciplina Fundamentos de Banco de Dados — Cenário 1: Sistema de biblioteca..
 
 **Integrantes do grupo:** 
 Eduardo Felicio, Sanderson Arantes, Júlio Cesar
